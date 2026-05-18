@@ -1,0 +1,27 @@
+# n8n data volume (credentials, execution history - never commit)
+.n8n/
+
+# Environment files (may contain secrets)
+.env
+.env.local
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node
+node_modules/
+
+# Ollama model files (too large, managed by Ollama separately)
+*.gguf
+*.bin
